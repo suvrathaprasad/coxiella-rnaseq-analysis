@@ -42,7 +42,7 @@ A Nextflow pipeline for the downstream analysis of RNA-seq data from a sheep cel
 1. Clone this repository.
 2. Create the conda environment:
    ```bash
-   mamba env create -f coxiella-env.yml
+   mamba env create -f coxiella-env.yaml
    ```
 3. Activate it:
    ```bash
