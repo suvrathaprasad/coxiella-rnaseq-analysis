@@ -1,0 +1,11 @@
+input: coxiella/samplesheet_coxiella.csv
+#outdir: coxiella/results
+fasta: mycoPCLS/ref/schaf/Ovis_aries.ARS-UI_Ramb_v3.0.dna.toplevel.fa
+gtf: mycoPCLS/ref/schaf/Ovis_aries.ARS-UI_Ramb_v3.0.116.gtf
+star_index: mycoPCLS/ref/schaf/star_index/
+dds_rdata:        coxiella/results/star_salmon/deseq2_qc/deseq2.dds.RData   
+gene_counts:      coxiella/results/star_salmon/salmon.merged.gene_counts.tsv 
+metadata:         coxiella/metadata_cox.csv
+species:          sheep
+annotation_cache: mycoPCLS/ref/annotation_cache
+outdir:           coxiella/results/coxiella

@@ -1,0 +1,62 @@
+# =============================================================================
+# coxiella-rnaseq-analysis .gitignore
+# Tracked on purpose: metadata_cox.csv, params_coxiella.yaml, nextflow.config,
+# coxiella.nf, coxiella-env.yml, bin/, README.md
+# =============================================================================
+
+# --- Nextflow runtime artefacts ---
+.nextflow/
+.nextflow.log*
+.nextflow.pid
+work/
+timeline*.html
+report*.html
+trace*.txt
+dag*.html
+dag*.png
+dag*.svg
+dag*.pdf
+
+# --- Pipeline outputs ---
+results/
+
+# --- Reference data and annotation caches ---
+ref/
+annotation_cache/
+
+# --- Large sequencing / reference / nf-core files ---
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.cram
+*.fa
+*.fa.gz
+*.fasta
+*.fasta.gz
+*.gtf
+*.gtf.gz
+*.RData
+*.rds
+
+# --- R ---
+.Rhistory
+.Rapp.history
+.Rproj.user/
+.Ruserdata
+*.Rout
+Rplots.pdf
+
+# --- Slurm ---
+slurm-*.out
+
+# --- Editor / OS ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/

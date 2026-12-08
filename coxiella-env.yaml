@@ -1,0 +1,41 @@
+name: coxiella
+channel:
+  - conda-forge
+  - bioconda
+dependencies:
+  # --- pipeline orchestration (nf-core/rnaseq runs in singularity) ---
+  - nextflow
+  - openjdk=17
+
+  # --- R ---
+  - r-base=4.3
+
+  # --- differential expression ---
+  - bioconductor-deseq2
+  - bioconductor-tximport
+  - bioconductor-summarizedexperiment
+  - bioconductor-apeglm
+
+  # --- plotting ---
+  - bioconductor-pcatools
+  - r-pheatmap
+  - bioconductor-complexheatmap
+  - r-rcolorbrewer
+  - r-ggrepel
+  - r-ggvenndiagram
+  - bioconductor-enhancedvolcano
+  - r-ggplot2
+  - bioconductor-rrvgo
+  - r-treemap
+
+  # --- functional annotation ---
+  - bioconductor-clusterprofiler
+  - bioconductor-enrichplot
+  - bioconductor-keggrest
+  - bioconductor-biomart
+  - bioconductor-org.hs.eg.db
+
+  # --- general ---
+  - r-dplyr
+  - r-tidyr
+  - r-readr

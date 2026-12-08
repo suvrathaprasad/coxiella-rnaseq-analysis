@@ -1,0 +1,13 @@
+sample,model,replicate
+Mono1,2D,1
+Mono2,2D,2
+Mono3,2D,3
+Mono4,2D,4
+HD1,3D_HD,1
+HD2,3D_HD,2
+HD3,3D_HD,3
+HD4,3D_HD,4
+VitC1,3D_VitC,1
+VitC2,3D_VitC,2
+VitC3,3D_VitC,3
+VitC4,3D_VitC,4
